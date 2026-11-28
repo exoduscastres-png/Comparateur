@@ -1,0 +1,151 @@
+:root {
+  --fond: #f6f7f9;
+  --carte: #ffffff;
+  --texte: #1f2933;
+  --secondaire: #6b7280;
+  --accent: #1f5f8b;
+  --bord: #e2e5e9;
+  --danger: #b3261e;
+  --ok: #2e7d32;
+  --neutre: #9e6b03;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--fond);
+  color: var(--texte);
+  font-size: 16px;
+}
+header {
+  background: #14324f;
+  color: #fff;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+header h1 { font-size: 1.15rem; margin: 0; }
+.sous-titre { display: block; font-size: .75rem; font-weight: 400; opacity: .8; }
+.actions-header { display: flex; gap: 8px; align-items: center; }
+.btn-mini {
+  background: rgba(255,255,255,.12);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,.35);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: .8rem;
+  cursor: pointer;
+}
+nav#onglets {
+  display: flex;
+  background: var(--carte);
+  border-bottom: 1px solid var(--bord);
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+nav#onglets button {
+  flex: 1;
+  padding: 12px 8px;
+  border: none;
+  background: none;
+  font-size: .95rem;
+  color: var(--secondaire);
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+}
+nav#onglets button.actif { color: var(--accent); border-bottom-color: var(--accent); font-weight: 600; }
+main { max-width: 860px; margin: 0 auto; padding: 16px; }
+footer { max-width: 860px; margin: 0 auto; padding: 8px 16px 32px; color: var(--secondaire); font-size: .78rem; }
+
+h2 { font-size: 1.05rem; margin: 18px 0 8px; }
+.carte {
+  background: var(--carte);
+  border: 1px solid var(--bord);
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+.carte-cliquable { cursor: pointer; }
+.carte-cliquable:hover { border-color: var(--accent); }
+.ligne { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.ligne .pousse { flex: 1; min-width: 120px; }
+.titre { font-weight: 600; }
+.meta { color: var(--secondaire); font-size: .82rem; }
+.pastille { width: 14px; height: 14px; border-radius: 50%; flex: none; }
+.badge {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 1px 8px;
+  font-size: .72rem;
+  font-weight: 600;
+}
+.badge-f { background: #e3f2e6; color: var(--ok); }
+.badge-n { background: #faf0d7; color: var(--neutre); }
+.badge-o { background: #f9e3e1; color: var(--danger); }
+.decompte { font-size: .8rem; color: var(--secondaire); }
+button.btn {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 14px;
+  font-size: .9rem;
+  cursor: pointer;
+}
+button.btn:disabled { opacity: .45; cursor: default; }
+button.btn-secondary {
+  background: none;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  padding: 7px 12px;
+  font-size: .85rem;
+  cursor: pointer;
+}
+button.btn-danger {
+  background: none;
+  color: var(--danger);
+  border: none;
+  cursor: pointer;
+  font-size: .8rem;
+  padding: 4px 6px;
+}
+.champ, select, textarea {
+  width: 100%;
+  padding: 9px 10px;
+  margin: 6px 0;
+  border: 1px solid var(--bord);
+  border-radius: 8px;
+  font-size: .95rem;
+  font-family: inherit;
+  background: #fff;
+}
+label.champ-libelle { font-size: .8rem; color: var(--secondaire); display: block; margin-top: 8px; }
+.formulaire { border-top: 1px dashed var(--bord); margin-top: 10px; padding-top: 8px; }
+.repli details { margin-top: 8px; }
+.repli summary { cursor: pointer; color: var(--accent); font-size: .88rem; }
+.voile {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 30, 45, .45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 20;
+  padding: 16px;
+}
+.boite {
+  background: #fff;
+  border-radius: 14px;
+  padding: 18px;
+  max-width: 420px;
+  width: 100%;
+}
+.boite h3 { margin: 0 0 10px; }
+.note-source { color: var(--accent); font-size: .78rem; word-break: break-all; }
+.retrait { border-left: 4px solid var(--danger); }
+.lien { color: var(--accent); text-decoration: none; }

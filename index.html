@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparateur — Présidentielle 2027, au prisme des ODD</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <h1>Comparateur <span class="sous-titre">Présidentielle 2027 · Cap ODD</span></h1>
+  <div class="actions-header">
+    <button id="btn-export" class="btn-mini" onclick="App.exporter()">⬇ Exporter</button>
+    <label class="btn-mini" for="fichier-import">⬆ Importer</label>
+    <input type="file" id="fichier-import" accept="application/json" onchange="App.importer(event)" hidden>
+  </div>
+</header>
+<nav id="onglets">
+  <button data-vue="candidats" class="actif">Candidats</button>
+  <button data-vue="odd">Par ODD</button>
+  <button data-vue="methodo">Méthodologie</button>
+</nav>
+<main id="app"></main>
+<footer>
+  <p>Données stockées localement dans votre navigateur. Grille ODD : cadre ONU (Agenda 2030), cibles France — référentiel national Insee/Cnis (98 indicateurs).</p>
+</footer>
+
+<div id="voile" class="voile" hidden>
+  <div class="boite">
+    <h3 id="boite-titre"></h3>
+    <div id="boite-contenu"></div>
+  </div>
+</div>
+
+<script src="js/data/odd.js"></script>
+<script src="js/data/candidats.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
