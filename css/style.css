@@ -10,6 +10,9 @@
   --neutre: #9e6b03;
 }
 * { box-sizing: border-box; }
+/* Correctif : l'attribut hidden doit primer sur display:flex,
+   sinon le voile (invisible) bloque toute la page. */
+[hidden] { display: none !important; }
 body {
   margin: 0;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
